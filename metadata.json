@@ -1,0 +1,6 @@
+{
+  "name": "SignalTV",
+  "description": "Watch live TV and streaming channels with custom IPTV playlists and Electronic Program Guide powered by iptv-org.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
